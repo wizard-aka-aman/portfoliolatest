@@ -16,7 +16,7 @@ function ContactMe() {
                         <img src={email} alt="email icon" />
                     </div>
 
-                    <a title="en56434@gmail.com" href="vishnuparihar239925@gmail.com" target="_blank" className="email-link">
+                    <a title="verma.aman99280@gmail.com" href="mailto:verma.aman99280@gmail.com" target="_blank" className="email-link">
                         Send me an email <img src={arrow} alt="arrow" />
                     </a>
                 </div>
@@ -26,7 +26,7 @@ function ContactMe() {
                         <img src={twitter} alt="twitter icon" />
                     </div>
 
-                    <a href="https://www.twitter.com/dixx_david" target="_blank" className="twitter-link">
+                    <a href="https://www.linkedin.com/in/aman-shyam-verma-99205624b" target="_blank" className="twitter-link">
                         Message me on Twitter <img src={arrow} alt="arrow icon" />
                     </a>
                 </div>
@@ -36,14 +36,14 @@ function ContactMe() {
                         <img src={github} alt="github icon" />
                     </div>
                     
-                    <a target="_blank" href="https://github.com/FullStackParihar" className="github-link">
+                    <a target="_blank" href="https://github.com/wizard-aka-aman" className="github-link">
                         Check out my Github<img src={arrow} alt="arrow icon" />
                     </a>
                 </div>
             </div>
 
             <p className="attr">
-                Designed and built by Vishnu Parihar
+                Designed and built by Aman Verma
             </p>
         </div>
     </section>

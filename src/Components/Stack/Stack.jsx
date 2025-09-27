@@ -1,24 +1,24 @@
 import { useState } from "react"
-import html from "../../assets/icons/html5-original.svg"
-import css from "../../assets/icons/css3-original.svg"
 import js from "../../assets/icons/javascript-original.svg"
-import tailwind from "../../assets/icons/tailwindcss-plain.svg"
-import react from "../../assets/icons/react-original.svg"
-import invision from "../../assets/icons/invision-icon.svg"
+import bt from "../../assets/icons/image.webp"
+import angular from "../../assets/icons/angular_icon_gradient.jpg"
 import SingleStack from "../SingleStack/SingleStack"
-import Node from "../../screenshots/Node.js.png"
-import Express from "../../screenshots/Express.png"
-import MongoDB from "../../screenshots/MongoDB.png"
+import asp from "../../assets/icons/asp_net_128_px.webp"
+import sql from "../../assets/icons/microsoft_sql_server.webp"
+import git from "../../assets/icons/github-icon-1-logo.webp"
+import c from "../../assets/icons/c.webp"
 import "./Stack.css"
 
 function Stack() {
    const [stack, setStack] = useState([
-  { name: "MongoDB", icon: MongoDB },
-  { name: "NODEJS", icon: Node },
-  { name: "Express", icon: Express },
+  { name: "Sql Server", icon: sql },
+  { name: "ASP.NET", icon: asp },
   { name: "JavaScript", icon: js },
-  { name: "Tailwind CSS", icon: tailwind },
-  { name: "ReactJS", icon: react }
+  { name: "BootStrap", icon: bt },
+  { name: "Angular", icon: angular },
+  { name: "Git & Github", icon: git },
+  { name: "C#", icon: c },
+
 ]);
 
 const mappedStack = [...stack].reverse().map(({ icon, name }) => {

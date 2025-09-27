@@ -3,13 +3,17 @@ import SingleProject from "../SingleProject/SingleProject"
 import "./Projects.css"
 
 
-import AdminPanel from "../../screenshots/AdminPanel.png"
-import Dashboard from "../../screenshots/Dashboard.png"
-import UserPanel from "../../screenshots/UserPanel.png"
-import music1 from "../../screenshots/music1.png"
-import music2 from "../../screenshots/music2.png"
-import JTS1 from "../../screenshots/JTS1.png"
-import JTS2 from "../../screenshots/JTS2.png"
+import sms1 from "../../assets/images/sms1.png"
+import sms2 from "../../assets/images/sms2.png"
+import sms3 from "../../assets/images/sms3.png"
+import sk1 from "../../assets/images/sk1.png"
+import sw1 from "../../assets/images/sw1.png"
+import sw2 from "../../assets/images/sw2.png"
+import sw3 from "../../assets/images/sw3.png"
+import sw4 from "../../assets/images/sw4.png"
+import insta1 from "../../assets/images/insta1.png"
+import insta2 from "../../assets/images/insta2.png"
+import insta3 from "../../assets/images/insta3.png"
  
 
 import arrow from "../../assets/icons/view-more-arrow.svg"
@@ -17,28 +21,38 @@ import arrow from "../../assets/icons/view-more-arrow.svg"
 
 function Projects() {
   const [projects, setProjects] = useState([{
-    name: "Hotel Management System",
-    description: "A hotel management system that allows users to book rooms, view available rooms, and manage their bookings. It is built with ReactJS and uses a mock API for data.",
-    stack: ["ReactJS", "Express", "Nodejs", "MongoBD"],
-    images: [AdminPanel, Dashboard, UserPanel],
-    links: ["https://hotel-management-7rg9.onrender.com", "https://github.com/FullStackParihar/Hotel_Management"]
+    name: "Society Management System",
+    description: "A web-based solution to manage residential societies efficiently Includes notices, billing, complaints, and user roles with real-time updates using SignalR. Built with Angular, ASP.NET Core, SQL Server, Redis, and supports PWA features like offline access and push notifications.",
+    stack: ["ASP.NET WEB API", "Angular", "SignalR", "Sql Server"],
+    images: [sms1, sms2,sms3],
+    links: ["https://wizardamansociety.netlify.app", "https://github.com/wizard-aka-aman/society_management_frontend"]
   },
 
   {
-    name: "My Music App",
-    description: "Not your average music app- it's packed with standard features like displaying the current song and artist details plus another cool feature, the ability of the background to adapt based on the current song or artist.",
-    stack: ["Reactjs", "Redux tool kit", "API integration", "Tailwind CSS"],
-    images: [music1, music2],
-    links: ["https://my-music-hub.netlify.app/", "https://github.com/FullStackParihar/my-music-app"]
+    name: "Splitwise",
+    description: "A web application that simplifies expense tracking ,Realtime chat and with groups and bill splitting among groups of friends, roommates, or colleagues. Inspired by the popular Splitwise platform, this project helps users manage shared expenses seamlessly.",
+    stack: ["ASP.NET WEB API", "Angular", "SignalR", "Sql Server"],
+    images: [sw1,sw2,sw3,sw4],
+    links: ["https://wizardamansplitwise.netlify.app/", "https://github.com/wizard-aka-aman/Splitwise_frontendUpdatedUI"]
   },
   {
-    name: "JTS-Transportations",
-    description: "A transport website developed with React and Tailwind CSS. It includes dynamic vehicle filtering, fleet display, and shimmer effect to enhance user experience. Integrated APIs for data rendering.",
-    stack: ["React.js", "Tailwind CSS", "API Integration"],
-    images: [JTS1, JTS2],
+    name: "Instagram",
+    description: "A full-stack social media application that replicates the core features of Instagram, enabling users to connect, share, and engage with content in real time. This project demonstrates end-to-end development skills by implementing all major functionalities of the Instagram platform.",
+    stack: ["ASP.NET WEB API", "Angular", "SignalR", "Sql Server"],
+    images: [insta1,insta2,insta3],
     links: [
-      "https://jts-transportations.netlify.app/",
-      "https://github.com/FullStackParihar/JTS-Tranposrtation"
+      "https://wizardamaninsta.netlify.app/",
+      "https://github.com/wizard-aka-aman/instagram_latest"
+    ]
+  },
+  {
+    name: "Skribbl.io",
+    description: "Skribble is a fun, interactive web-based multiplayer game where users can draw, guess, and compete in real-time. Players take turns sketching a given word while others try to guess it correctly within a time limit. The platform encourages creativity, quick thinking, and collaboration.",
+    stack: ["ASP.NET WEB API", "Angular", "SignalR", "Sql Server"],
+    images: [sk1],
+    links: [
+      "https://wizardamanskribbl.netlify.app/",
+      "https://github.com/wizard-aka-aman/Skribbl/"
     ]
   }
   ])
@@ -55,7 +69,7 @@ function Projects() {
           {mappedProjects}
         </div>
 
-        <a href="https://github.com/FullStackParihar" target="_blank" >
+        <a href="https://github.com/wizard-aka-aman" target="_blank" >
           <button className="view-more">
             View more on Github
             <img src={arrow} alt="" />

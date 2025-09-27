@@ -77,7 +77,7 @@ function Hero() {
 
           <ul>
             <li>
-              <a onClick={() => setNavIsOpened(false)} href="https://github.com/FullStackParihar" target="_blank">My Github</a>
+              <a onClick={() => setNavIsOpened(false)} href="https://github.com/wizard-aka-aman" target="_blank">My Github</a>
             </li>
           </ul>
         </nav>
@@ -93,16 +93,16 @@ function Hero() {
 
 
         <p className="sub-heading">
-          Hey, i'm Vishnu Parihar.
+          Hey, i'm Aman Verma.
         </p>
 
         <div className="hero-heading">
-          <h1>MERN STACK DEVELOPER </h1>
+          <h1>Angular & DotNet DEVELOPER </h1>
 
         </div>
 
         <p className="hero-intro">
-          Mainly building with ReactJS, I focus on turning ideas into functional and visually stunning realities. Lets collaborate and create something remarkable together!
+          Mainly building with Angular and .Net, I focus on turning ideas into functional and visually stunning realities. Lets collaborate and create something remarkable together!
         </p>
 
         <div className="hero-ctas">
